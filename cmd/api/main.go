@@ -56,7 +56,7 @@ func loggerMiddleware(next http.HandlerFunc) http.HandlerFunc {
 
 func getPhoneNumbers(accessToken string, wabaId string) (*PhoneNumbersResponse, error) {
 	url := fmt.Sprintf(
-		"https://graph.facebook.com/v23.0/%s/phone_numbers?access_token=%s",
+		"https://graph.facebook.com/v25.0/%s/phone_numbers?access_token=%s",
 		wabaId,
 		accessToken,
 	)
